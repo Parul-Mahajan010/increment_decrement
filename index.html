@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--wrapper-->
+    <div
+      class="w-[100vw] h-[100vh] flex flex-col items-center overflow-hidden justify-center bg-black gap-10"
+    >
+      <div class="text-white font-medium text-[20px]">INCREMENT DECREMENT</div>
+
+      <div
+        class="bg-white flex flex-row text-[30px] gap-10 p-4 px-3 rounded-sm"
+      >
+        <!-- -ve btn -->
+        <button onclick="decrement()" class="border-r-2 pr-5 border-gray-500">
+          <i class="fa-solid fa-minus"></i>
+        </button>
+
+        <div id="counter" class="font-bold">0</div>
+
+        <!-- +ve btn -->
+        <button class="border-l-2 pl-4 border-gray-400" onclick="increment()">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
